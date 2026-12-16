@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Premium Vanilla JS Landing Page",
   "scripts": {
-    "start": "serve .",
-    "dev": "npx serve ."
+    "start": "node init && serve .",
+    "dev": "node init && npx serve ."
   },
   "devDependencies": {
     "serve": "^14.2.1"
